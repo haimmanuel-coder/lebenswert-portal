@@ -8,5 +8,6 @@ overrides:
   tailwindcss>nanoid: 3.3.7
   # Sicherheits-Overrides fuer transitive Abhaengigkeiten, die nicht direkt
   # in package.json aktualisierbar sind (siehe pnpm audit vom 27.07.2026):
+  proxy-addr: ^2.0.8
   path-to-regexp: ^0.1.13
   dompurify: ^3.4.12
